@@ -1,0 +1,29 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 2
+    groups:
+      routine-updates:
+        update-types: ["minor", "patch"]
+  - package-ecosystem: "pip"
+    directory: "/examples/intune-change-briefing"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 2
+    groups:
+      routine-updates:
+        update-types: ["minor", "patch"]
+  - package-ecosystem: "pip"
+    directory: "/examples/realtime-voice-screen-share"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 2
+    groups:
+      routine-updates:
+        update-types: ["minor", "patch"]
