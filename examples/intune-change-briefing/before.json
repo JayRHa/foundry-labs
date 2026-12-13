@@ -1,0 +1,7 @@
+{
+  "policy": "Windows 11 quality update acceleration",
+  "include": [
+    "Pilot ring"
+  ],
+  "exclude": []
+}

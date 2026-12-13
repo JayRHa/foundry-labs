@@ -37,6 +37,8 @@ Each example has its own setup instructions. In general, you need:
 
 ## Quickstart
 
+[Who receives the update after this change?](examples/intune-change-briefing/review.example.md) Compare two policy snapshots locally. The sample highlights a change from the pilot to a larger target group and a new exclusion.
+
 Start with the [synthetic change](examples/intune-change-briefing/change.example.json). From the [briefing directory](examples/intune-change-briefing/), install its requirements and run `python review_change.py change.example.json --dry-run`. This validates the sample locally. A live briefing uses the configured Foundry deployment and can incur token charges.
 
 The [realtime lab](examples/realtime-voice-screen-share/) uses a separate deployment and a WebRTC browser session. Audio and shared visual context may incur usage charges. Share a window containing only the demo, then stop sharing and end the session.

@@ -26,6 +26,11 @@ The example is deliberately read-only:
 - It does not connect to Microsoft Intune.
 - It does not approve or execute the change.
 
+
+## Offline assignment review
+
+Run `python compare_assignments.py` from this folder to compare [before](before.json) and [after](after.json) against the scope in [the briefing](change.example.json). Read the [expected Markdown](review.example.md). This uses the Python standard library, makes no model calls and submits no changes. For your own snapshots, pass the before, after and briefing paths as three positional arguments. Use stable IDs instead of ambiguous display names. This is a comparison of direct targets, not a calculation of device membership.
+
 ## Architecture
 
 ```text
